@@ -14,4 +14,14 @@ Avantages,
 Inconvénients,
 Développeurs.
 
-[ici](file:///C:/Users/Bernard/Downloads/Alcaro%20Barry%20Fassio%20Nguyen%20Vellinger%20Smith%20Szszech%20GESTION%20PROJET%20(1).pdf)
+GITHUB, logiciel sorti en 2008, est basé sur un service d’hébergement et de gestion de
+développements de logiciels, partage de codages... Il est actuellement reconnu comme le plus
+grand logiciel mondial dans ce domaine.
+Le site est ouvert à différents utilisateurs, variant entre compte professionnel payant et compte
+particulier gratuit.
+Le logiciel en chiffre (2016) :
+- 14 millions d’utilisateurs
+- 35 millions de dépôts de projets
+GITHUB se tourne l'aspect social du développement. Mise à part les possibilités d’hébergements
+de projets, le logiciel propose un système de « flux » tel que les réseaux sociaux : la possibilité
+de suivre des personnes, des projets…
