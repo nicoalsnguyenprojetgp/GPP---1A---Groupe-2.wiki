@@ -13,3 +13,5 @@ L’aspect esthétique,
 Avantages,
 Inconvénients,
 Développeurs.
+
+Vous trouverez ci-joint un PDF détaillé de l'objectif 1 : 
