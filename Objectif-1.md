@@ -14,4 +14,4 @@ Avantages,
 Inconvénients,
 Développeurs.
 
-Vous trouverez ci-joint un PDF détaillé de l'objectif 1 : 
+[ici](file:///C:/Users/Bernard/Downloads/Alcaro%20Barry%20Fassio%20Nguyen%20Vellinger%20Smith%20Szszech%20GESTION%20PROJET%20(1).pdf)
